@@ -10,21 +10,29 @@ macOS opens KVIrc without a Gatekeeper prompt.
 
 ## Install
 
-    brew install kvirc/kvirc/kvirc
+```sh
+brew install kvirc/kvirc/kvirc
+```
 
 For the current development version (built from master):
 
-    brew install --HEAD kvirc/kvirc/kvirc
+```sh
+brew install --HEAD kvirc/kvirc/kvirc
+```
 
 On macOS, to launch KVIrc from Finder, Launchpad or Spotlight, link the app into /Applications:
 
-    ln -sf "$(brew --prefix)/opt/kvirc/KVIrc.app" /Applications/KVIrc.app
+```sh
+ln -sf "$(brew --prefix)/opt/kvirc/KVIrc.app" /Applications/KVIrc.app
+```
 
 `kvirc` is also available on your PATH.
 
 ## Upgrading
 
-    brew upgrade kvirc
+```sh
+brew upgrade kvirc
+```
 
 ## Maintaining
 
